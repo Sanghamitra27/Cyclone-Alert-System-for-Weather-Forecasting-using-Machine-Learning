@@ -158,7 +158,7 @@ This project has been published as:
 
 **Paper ID:** JETIR2604564
 
-**Authors:** Abhijeet Panigrahi, Anjali Patnaik, Sanghamitra Samantara, B. Ujalesh Subudhi
+**Authors:** Sanghamitra Samantara, Abhijeet Panigrahi, Anjali Patnaik, B. Ujalesh Subudhi
 
 **Publication:** http://www.jetir.org/view?paper=JETIR2604564
 
@@ -176,7 +176,7 @@ Future improvements include:
 
 ## 👨‍💻 Author
 
-**Abhijeet Panigrahi**
+**Sanghamitra Samantara**
 
-B.Tech – Computer Science and Engineering
+B.Tech – Electronics and Computer Science
 NIST University, Berhampur, Odisha
